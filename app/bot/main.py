@@ -85,4 +85,4 @@ async def start_polling_async(bot: Bot, dp: Dispatcher) -> None:
         raise
 
     logger.info("Starting long polling…")
-    await dp.start_polling(bot)
+    await dp.start_polling(bot,  polling_timeout=20)
